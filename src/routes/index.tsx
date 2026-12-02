@@ -36,7 +36,9 @@ export const Route = createFileRoute("/")({
     },
     { name: "twitter:image", content: "https://www.adeydigital.com/og-image.jpg" },
   ]
-}),
+  }),
+  component: Landing,
+});
 
 export const BOUQUETS = [
   { id: "blush-romance", name: "Blush Romance", note: "Blush roses · soft peonies", image: blush.url, mood: "Soft & romantic", tone: "rose" },
